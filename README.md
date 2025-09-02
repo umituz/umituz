@@ -3,7 +3,7 @@
 <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/umituz?style=social)](https://github.com/umituz)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/umituz)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/umituzz)
 [![Website](https://img.shields.io/badge/-Website-FF7139?style=flat&logo=Firefox-Browser&logoColor=white)](https://umituz.com)
 
 </div>
@@ -75,7 +75,7 @@ Full-stack developer with **7+ years of experience** (since 2018) in building sc
 
 [![Website](https://img.shields.io/badge/🌐-Website-blue?style=for-the-badge)](https://umituz.com)
 [![Email](https://img.shields.io/badge/📧-Email-red?style=for-the-badge)](mailto:hello@umituz.com)
-[![LinkedIn](https://img.shields.io/badge/💼-LinkedIn-blue?style=for-the-badge)](https://linkedin.com/in/umituz)
+[![LinkedIn](https://img.shields.io/badge/💼-LinkedIn-blue?style=for-the-badge)](https://linkedin.com/in/umituzz)
 [![GitHub](https://img.shields.io/badge/👨‍💻-GitHub-black?style=for-the-badge)](https://github.com/umituz)
 
 </div>
